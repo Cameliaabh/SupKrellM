@@ -1,0 +1,110 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Rapport Système</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #000;     
+            margin: 0;
+            padding: 20px;
+            text-align: center;
+            color: white;          
+        }
+
+        h1 {
+            font-size: 32px;
+            margin-bottom: 30px;
+            color: green;        
+            text-decoration: underline; 
+        }
+
+        .container {
+            display: flex;
+            flex-direction: column;
+            gap: 25px;
+            width: 90%;
+            max-width: 900px;
+            margin: auto;
+        }
+
+        .card {
+            background: #111;      
+            padding: 20px;
+            border-radius: 15px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.6);
+            text-align: left;
+        }
+
+        .card h2 {
+            color: green ;        
+            text-decoration: underline;
+            margin-top: 0;
+        }
+
+        ul {
+            padding-left: 20px;
+        }
+    </style>
+
+
+</head>
+
+<body>
+    <h1>Rapport Système</h1>
+    <div class="container">
+    
+        <div class="card">
+            <h2>Informations générales</h2>
+            
+        <p><strong>Date :</strong> 2025-11-21 16:32:16</p>
+        <p><strong>Nom d'hôte :</strong> camelia-QEMU-Virtual-Machine</p>
+        <p><strong>Version noyau :</strong> Linux version 6.14.0-35-generic (buildd@bos03-arm64-048) (aarch64-linux-gnu-gcc-13 (Ubuntu 13.3.0-6ubuntu2~24.04) 13.3.0, GNU ld (GNU Binutils for Ubuntu) 2.42) #35~24.04.1-Ubuntu SMP PREEMPT_DYNAMIC Tue Oct 14 13:30:46 UTC 2</p>
+        <p><strong>Uptime :</strong> 18h 8min</p>
+    
+        </div>
+        
+        <div class="card">
+            <h2>Mémoire</h2>
+            
+        <p><strong>Mémoire totale :</strong> 3993140 kB</p>
+        <p><strong>Utilisée :</strong> 444652 kB</p>
+        <p><strong>Disponible :</strong> 1650080 kB</p>
+    
+        </div>
+        
+        <div class="card">
+            <h2>Réseau</h2>
+            <ul><li>lo : reçus 1498326 o, envoyés 1498326 o</li><li>enp0s1 : reçus 1723602851 o, envoyés 35732281 o</li></ul>
+        </div>
+        
+        <div class="card">
+            <h2>Disques</h2>
+            <ul><li>tmpfs — 2,2M / 390M (libre : 388M)</li><li>/dev/vda2 — 14G / 62G (libre : 46G)</li><li>tmpfs — 31M / 2,0G (libre : 1,9G)</li><li>tmpfs — 8,0K / 5,0M (libre : 5,0M)</li><li>efivarfs — 15K / 256K (libre : 242K)</li><li>/dev/vda1 — 6,4M / 1,1G (libre : 1,1G)</li><li>tmpfs — 148K / 390M (libre : 390M)</li></ul>
+        </div>
+        
+        <div class="card">
+            <h2>Température</h2>
+            Aucun capteur détecté
+        </div>
+        
+        <div class="card">
+            <h2>Alimentation</h2>
+            Aucun périphérique d'alimentation détecté
+        </div>
+        
+        <div class="card">
+            <h2>Processus</h2>
+            <ul><li>44528 camelia 33.3 0.2 python3</li><li>43947 camelia 8.9 7.6 code</li><li>44231 camelia 5.2 11.3 code</li><li>44009 camelia 2.4 6.8 code</li><li>43875 camelia 2.0 4.9 code</li><li>1791 camelia 1.5 9.1 gnome-shell</li><li>44023 camelia 1.1 3.5 code</li><li>43993 camelia 1.1 3.9 code</li><li>44066 camelia 0.8 2.7 code</li><li>44024 camelia 0.4 2.6 code</li><li>44347 camelia 0.3 2.7 code</li><li>44504 camelia 0.3 0.7 tracker-extract</li><li>43924 camelia 0.1 1.7 code</li><li>2121 camelia 0.0 1.0 Xwayland</li><li>39882 root 0.0 0.0 kworker/u16:0-events_unbound</li><li>36541 root 0.0 0.0 kworker/u16:5-flush-253:0</li><li>44126 camelia 0.0 0.1 pet</li><li>43865 root 0.0 0.0 kworker/u16:2-flush-253:0</li><li>688 root 0.0 0.5 snapd</li><li>37360 root 0.0 0.0 kworker/0:1-events</li></ul>
+        </div>
+        
+        <div class="card">
+            <h2>Services Web</h2>
+            <ul><li>http_80 : Erreur</li><li>https_443 : Erreur</li></ul>
+        </div>
+        
+    </div>
+</body>
+</html>
