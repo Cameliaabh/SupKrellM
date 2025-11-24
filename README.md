@@ -1,15 +1,15 @@
-# SupKrellM - Générateur de Rapport Système
+SupKrellM - Générateur de Rapport Système
 
-## 📋 Vue d'ensemble
+Vue d'ensemble
 
-**SupKrellM** est un outil Python qui collecte les métriques de votre système Linux et génère un **rapport HTML interactif et visuellement attrayant**. C'est un système de monitoring léger qui fournit une vue d'ensemble complète de l'état de votre machine.
+SupKrellM est un outil Python qui collecte les métriques de votre système Linux et génère un **rapport HTML interactif et visuellement attrayant**. C'est un système de monitoring léger qui fournit une vue d'ensemble complète de l'état de votre machine.
 
-### Objectif principal
+Objectif principal
 Automatiser la collecte d'informations système et les présenter sous forme de rapport web professionnel, facilement lisible et consultable.
 
 ---
 
-## 🎯 Fonctionnalités
+ Fonctionnalités
 
 Le rapport généré affiche :
 
